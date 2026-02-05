@@ -1,1 +1,1 @@
-Welcome to the dotfiles wiki!
+[[ターミナルの見た目をSolarizedにする設定]]
