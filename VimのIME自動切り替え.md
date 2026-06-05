@@ -17,3 +17,9 @@ $ brew install im-select
 #### Obsidian
 
 Vim IM Selectにて、VSCodeと同様に設定
+
+##### Windowsの場合
+
+* Windows Default IM: `0`
+* Obtaining Command on Windows: zenhan.exe の絶対パス
+* Switching Command on Windows: zenhan.exe の絶対パス `{im}`
