@@ -9,7 +9,7 @@ $ brew install im-select
 
 ```json
 "vim.autoSwitchInputMethod.enable": true,
-"vim.autoSwitchInputMethod.defaultIM": "com.apple.keylayout.ABC", // Winの場合は。。。？
+"vim.autoSwitchInputMethod.defaultIM": "com.apple.keylayout.ABC",
 "vim.autoSwitchInputMethod.obtainIMCmd": "/opt/homebrew/bin/im-select",
 "vim.autoSwitchInputMethod.switchIMCmd": "/opt/homebrew/bin/im-select {im}",
 ```
